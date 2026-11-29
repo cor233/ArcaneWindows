@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.0.35",
-  "versionCode": 23,
-  "notes": "## 1.0.35\n\n  ### 日志：\n    1、修复已知bug，新增未知bug。\n    2、修复Lily、老王反馈的bug。\n    3、新增电影的弹幕匹配逻辑。\n",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-23/arcane-Windows-1.0.35-update.zip",
-  "sha256": "5e8fe5c1b3b62624e55b47d631761b5162e39409c94f20398958b0d392f9bf72",
-  "sizeBytes": 7952955
+  "versionName": "1.0.36",
+  "versionCode": 25,
+  "notes": "## 1.0.36\n\n  ### 日志：\n    1、修复已知bug，新增未知bug。\n   2、新增ESC退出全屏。\n",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-25/arcane-Windows-1.0.36-update.zip",
+  "sha256": "66c35edabc07beb799ca82bd96fec63f1565148487edbc5fb9336042c8d64ba7",
+  "sizeBytes": 7982140
 }
