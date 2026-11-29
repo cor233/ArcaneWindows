@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.0.37",
-  "versionCode": 26,
-  "notes": "## 1.0.37\n\n  ### 日志：\n    1、修复已知bug，新增未知bug。\n   2、新增ESC退出全屏。\n   3、新增自定义弹幕字体。\n",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-26/arcane-Windows-1.0.37-update.zip",
-  "sha256": "2c2137a94de996faa449f12b68d0c825ee4aec44b62316c24710741cace665a0",
-  "sizeBytes": 7982701
+  "versionName": "1.0.38",
+  "versionCode": 28,
+  "notes": "## 1.0.38\n\n  ### 日志：\n    1、修复已知bug，新增未知bug。\n   2、新增ESC退出全屏。\n   3、新增自定义弹幕字体。\n   4、首页 详情页优化。\n",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-28/arcane-Windows-1.0.38-update.zip",
+  "sha256": "2bacb2cf7d67f97bcd279e5ef8c1497be2ee7e855e077c253c9a6afb5e350442",
+  "sizeBytes": 7983550
 }
