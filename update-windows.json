@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.0.40",
-  "versionCode": 30,
-  "notes": "## 1.0.39\n\n  ### 日志：\n    1、修复已知bug，新增未知bug。\n   2、新增ESC退出全屏。\n   3、新增自定义弹幕字体。\n   4、首页 详情页优化。\n  5、适配webhome源的TMDB识别。",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-30/arcane-Windows-1.0.40-update.zip",
-  "sha256": "4ad8edb3efd8c6167575ae296d92251098c0edc39ead9c6c300b5a1443845278",
-  "sizeBytes": 7999975
+  "versionName": "1.0.48",
+  "versionCode": 36,
+  "notes": "## 1.0.48\n\n  ### 日志：\n    1、修复已知bug，新增未知bug。\n    2、优化启动速度。\n  ",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-36/arcane-Windows-1.0.48-update.zip",
+  "sha256": "7b5b06995f27c23dd975f50725965f74102b6525a0e5c83817ee2d7408c3ceb0",
+  "sizeBytes": 8053250
 }
