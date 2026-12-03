@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.0.55",
-  "versionCode": 46,
-  "notes": "## 1.0.55\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、优化启动速度。\r\n    3、新增豆瓣评论。\r\n  \r\n  ",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-46/arcane-Windows-1.0.55-update.zip",
-  "sha256": "4cb1e84ae7b38e9f3d1f989bc07c7156671915e7e1b9a45ebe2b6e12b567e4f5",
-  "sizeBytes": 8374396
+  "versionName": "1.0.56",
+  "versionCode": 47,
+  "notes": "## 1.0.56\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、优化启动速度。\r\n    3、新增豆瓣评论。\r\n  \r\n  ",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-47/arcane-Windows-1.0.56-update.zip",
+  "sha256": "ddc46ebd3dd9e022ab97b4dcd894136627d463c2c38212b0449f5d2c41c05db2",
+  "sizeBytes": 8377859
 }
