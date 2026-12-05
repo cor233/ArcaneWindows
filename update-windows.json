@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.0.67",
-  "versionCode": 61,
-  "notes": "## 1.0.67\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、优化启动速度。\r\n    3、新增直播功能。\r\n    4、搜索页面左侧站源支持右键置顶。\r\n  \r\n  ",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-61/arcane-Windows-1.0.67-update.zip",
-  "sha256": "1125d78116cc60dffcfbced7eb46068b51448b587a226e7c04de3decc90a62b3",
-  "sizeBytes": 8629146
+  "versionName": "1.0.68",
+  "versionCode": 63,
+  "notes": "## 1.0.68\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n    2、优化启动速度。\r\n    3、新增直播功能。\r\n    4、搜索页面左侧站源支持右键置顶。\r\n  \r\n  ",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-63/arcane-Windows-1.0.68-update.zip",
+  "sha256": "35eba2d2fe03c3bc930382c8c7204f248cd43b9ed575b6c80d00f66635f6c627",
+  "sizeBytes": 8655893
 }
