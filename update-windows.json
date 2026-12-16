@@ -3,10 +3,10 @@
   "appId": "arcane.windows",
   "platform": "windows",
   "arch": "x64",
-  "versionName": "1.0.80",
-  "versionCode": 76,
-  "notes": "## 1.0.80\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n\r\n  \r\n  ",
-  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-76/arcane-Windows-1.0.80-update.zip",
-  "sha256": "cfc01ae8cdf5fa64928b687f38c9977b63f8e7f7f4a396a559896fe1af4c8c68",
-  "sizeBytes": 9139688
+  "versionName": "1.0.87",
+  "versionCode": 83,
+  "notes": "## 1.0.87\r\n\r\n  ### 日志：\r\n    1、修复已知bug，新增未知bug。\r\n\r\n  \r\n  ",
+  "zipUrl": "https://github.com/piaoyizy/ArcaneWindows-Releases/releases/download/windows-83/arcane-Windows-1.0.87-update.zip",
+  "sha256": "a9c4ce6502a8c15e6e2f11562071bc139d2528de99b96ea139901c2e9357fb4f",
+  "sizeBytes": 9216616
 }
